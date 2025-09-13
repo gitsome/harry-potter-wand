@@ -81,7 +81,7 @@ Next is the schematic:
 
 ### 🔋 Battery
 
-- Cut off the batter terminal connector from the batter  
+- Cut off the battery terminal connector from the end of the battery wires  
 - Strip the wires from both the positive and negative wires  
 - Solder the red to the positive pad and the black to the negative pad on the bottom of the MG24 chip  
 - You can test if it is connected by plugging in the USB-C cord, the MG24 will have a blinking light if the battery is detected and charging
