@@ -94,7 +94,7 @@ You will need to run four wires from the MG24 from the base of the controller up
 
 One of the wires will go from ground of the MG24 to the common-cathode pin of the LED ( usually the longest pin on the LED is the common cathode ).
 
-You will then need to wire each color with the appropriate resistor along the path. Note, the resistors can be thick, so you'll want to stagger them up the path of the wand so they aren't not grouped right next to each other. Each wire needs to start at about 13 inches in length, you can cut the excess off later.
+You will then need to wire each color with the appropriate resistor along the path. Note, the resistors can be thick, so you'll want to stagger them up the path of the wand so they aren't grouped right next to each other. Each wire needs should be about 13 inches in length, you can cut the excess off later.
 
 #### 🔴 Red Wire
 
@@ -134,6 +134,8 @@ Once the electronics are wired up, you can loosely tap the components in place w
 - Then begin to use super glue around the edges bit by bit  
 - Take off the tape and add more super glue  
 - That's it!!!
+
+![wand_assembly](wand_assembly.jpeg)
 
 You can still update the code and charge the battery from the bottom, but you should have a sturdy wand ready for Halloween! Enjoy and provide feedback and let me know if you need any help!
 
